@@ -1,0 +1,9 @@
+doctype html
+html
+  head
+    title Add User
+  body
+    h1 Add a User
+    form(action="/users/add" method="POST")
+      input(type="text" name="name" placeholder="Enter name" required)
+      button(type="submit") Add
